@@ -1,1 +1,18 @@
-页面介绍
+# 组件说明文档
+> 完成度百分之90以上请加入
+
+## 设定
+
+* 说明传递参数
+* 说明样式
+* 说明未实现部分
+* 不要和vuex耦合太严重，导致无法重复使用
+
+## 组件
+
+### collectitem
+
+传递`props`:`['headerIconName', 'itemName', 'tailIconName', 'badgeNum', 'itemClass']`
+
+
+
