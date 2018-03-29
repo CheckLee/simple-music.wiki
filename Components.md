@@ -10,7 +10,7 @@
 
 ## 组件
 
-### collectitem
+### [95%]collectitem
 
 传递`props`:`['headerIconName', 'itemName', 'tailIconName', 'badgeNum', 'itemClass']`
 
