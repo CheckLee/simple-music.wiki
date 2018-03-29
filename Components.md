@@ -14,5 +14,5 @@
 
 传递`props`:`['headerIconName', 'itemName', 'tailIconName', 'badgeNum', 'itemClass']`
 
-
+### [30%]button
 
