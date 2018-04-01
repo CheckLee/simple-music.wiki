@@ -10,10 +10,11 @@
 
 ## 组件
 
-### [95%]collectitem
+### collect-item
 
 传递`props`:`['headerIconName', 'itemName', 'tailIconName', 'badgeNum', 'itemClass']`
 
+#### 例子
 * `itemClass`可选选项为`icon`和`text`，其中`icon`以及默认样式如下：
 ![icon-collect-item](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/iconcollectItem.png)
 
@@ -40,12 +41,27 @@ item-class="text"
 </collect-item>
 ```
 
-**注意：props都不为`required`，可不传递**
+### [70%]main-button
 
-#### TODO
-* [ ] - 点击样式
-* [ ] - 触发事件
+可传递`props`为
+* toggle - 是否开启多次点击样式切换，设为`false`只能点击一次，只有一次样式切换。设置为`true`有多次样式切换
+* buttonNameList - 点击前点击后的按钮文字切换列表
+* buttonSize - 目前可选制定为`medium, large`
+  * `medium` - 高度`35px`，字体大小为`14px`
+  * `large` - 高度为`46px`，字体大小为`16px`
+* buttonStatus - 设置按钮初始状态，`false`为未点击，`true`为已经点击
 
-### [30%]button
+#### 例子
 
-完成度50%以上再补充。
+* 只能切换一次，默认状态为未点击，`medium`按钮
+
+
+
+```HTML
+<main-button 
+:toggle="false" 
+:button-name-list="['签到', '已签到']" 
+button-size="medium" 
+:button-status="false">
+</main-button>
+```
