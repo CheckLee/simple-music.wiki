@@ -41,6 +41,10 @@ item-class="text"
 </collect-item>
 ```
 
+### [30%]img-collect-item
+
+样式预览暂见`account/fans`
+
 ### [70%]main-button
 
 可传递`props`为
@@ -55,7 +59,7 @@ item-class="text"
 
 * 只能切换一次，默认状态为未点击，`medium`按钮
 
-
+![medium-main-button](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/mediummainbutton.png)
 
 ```HTML
 <main-button 
@@ -65,3 +69,6 @@ button-size="medium"
 :button-status="false">
 </main-button>
 ```
+
+#### TODO
+* [ ] - 添加`small`和`smaller`按钮样式
