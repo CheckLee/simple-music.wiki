@@ -72,3 +72,40 @@ button-size="medium"
 
 #### TODO
 * [ ] - 添加`small`和`smaller`按钮样式
+
+### [40%] float-button
+
+目前可传递`props`:
+
+* `buttonIconName`
+
+#### 例子
+
+![base-float-button](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/floatButton.png)
+
+```HTML
+<float-button button-icon-name="create"></float-button>
+```
+
+#### TODO
+
+* [ ] - 未指定按钮大小
+
+### [80%]inf-preloader
+
+目前可传递`props`:
+
+* `color` - 目前只支持`blue, black, white, yellow, green`
+* `size` - 默认中号，支持`large, small`
+
+#### 例子
+
+![inf-cirle-preloader](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/infcirclepreloader.gif)
+
+```HTML
+<inf-circle-loader size="large" color="blue"></inf-circle-loader>
+```
+
+#### TODO
+
+* [ ] 修复彩色版本bugs
