@@ -1,3 +1,5 @@
+
+***
 # 页面说明文档
 
 > 主要是对所有页面的介绍，这样沟通起来比较方便，说明页面完成度，以及页面后续改进
@@ -49,6 +51,8 @@
 * [ ] - 放入垃圾桶 （不知道这个后续有啥效果）
 * [ ] - 跑步FM （后续扩展）
 
+***
+
 ### 歌单 (SongList)
 
 > 单歌单的框架 —— SongListFrame
@@ -60,4 +64,32 @@
 * [ ] - 后台接口
 * [ ] - 过滤歌单
 
-### 
+***
+
+### 主播电台 （Radio）
+
+> 里面自组件对应关系
+> * 付费精品    —— Pay
+> * 电台个性推荐 —— Personal
+> * 分类电台框架 —— RadioFrame
+
+![Radio](https://raw.githubusercontent.com/CheckLee/simple-music/dev/protoPicture/pages/FoundMusic/Radio.png)
+
+#### TODO
+
+* [ ] - 后台接口
+
+***
+
+### 排行榜 （Rank）
+
+> 里面自组件对应关系
+> * 全球榜 —— GlobalRank
+> * 官方榜 —— OfficialRank
+> * 用户榜 —— UserFrame
+
+![Rank](https://raw.githubusercontent.com/CheckLee/simple-music/dev/protoPicture/pages/FoundMusic/Rank.png)
+
+#### TODO
+
+* [ ] - 后台接口
