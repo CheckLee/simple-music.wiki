@@ -52,6 +52,8 @@ item-class="text"
 
 #### 例子
 
+![fans-img-collect-item](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/fansimgcollectitem.png)
+
 ```HTML
 <img-collect-item
       img-url="https://raw.githubusercontent.com/CheckLee/simple-music/dev/src/assets/img/default_avatar.png"
@@ -79,6 +81,8 @@ item-class="text"
 * itemSubTitle - 转发动态次级标签
 
 #### 例子
+
+![share-item](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/shareitem.png)
 
 ```HTML
 <share-item
@@ -204,6 +208,8 @@ button-size="medium"
 * @clickit - 
 
 #### 例子
+
+![img-pre-viwer](https://raw.githubusercontent.com/JiangWeixian/simple-music/dev/protoPicture/components/imgpreviewer.gif)
 
 ```HTML
 <img-pre-viewer
