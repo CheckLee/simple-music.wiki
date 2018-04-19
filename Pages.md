@@ -53,7 +53,6 @@
 
 ![JustifyOrder](https://raw.githubusercontent.com/CheckLee/simple-music/dev/protoPicture/pages/FoundMusic/JustifyOrder.png)
 
-* [✔] - 已完成
 
 * ### 私人FM （FM-PersonalFM）
 
